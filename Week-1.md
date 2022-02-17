@@ -21,3 +21,7 @@
 **Verwijderen**
 * "Vrienden" systeem
 * Vrienden toevoegen en verwijderen
+
+
+## Progressive enhancement
+**Inspiratie**
