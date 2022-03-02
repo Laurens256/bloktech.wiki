@@ -1,3 +1,5 @@
+Op deze pagina zal ik de gedachtegang en keuzes die tot mijn uiteindelijk concept hebben geleden uitleggen.
+
 ## Job stories
 * Wanneer ik wil matchen met mensen wil ik ze naar links en rechts kunnen swipen voor "wel matchen" en "niet matchen"
 * Wanneer ik gematched ben met iemand wil ik ze een bericht kunnen sturen zodat ik contact met ze kan maken.
