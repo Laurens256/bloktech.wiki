@@ -24,6 +24,6 @@
 * [Resources](https://github.com/Laurens256/bloktech/wiki/Meta#resources)
 
 ## Changelog
-* [1.0.0](#)
-* [2.0.0](#)
-* [3.0.0](#)
+* [1.0.0](https://github.com/Laurens256/bloktech/wiki/Changelog#100)
+* [2.0.0](https://github.com/Laurens256/bloktech/wiki/Changelog#200)
+* [3.0.0](https://github.com/Laurens256/bloktech/wiki/Changelog#300)
