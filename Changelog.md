@@ -11,3 +11,5 @@ Kleine aanpassing aan mappenstructuur. Tijdelijke oplossing voordat de hele stru
 Mappenstructuur volledig aangepast. Mapje voor utils, database, socket etc.
 ### 2.1.0
 In plaats van statische html pagina, wordt er nu gebruik gemaakt van de Handlebars templating engine. Nog niet echt een nut voor maar kan handig zijn in de toekomst.
+### 2.1.1
+timeCheck.js toegevoegd aan utils. Deze file regelt alles mbt data en tijden. Voorheen werd dit gedaan in messages.js. Voordeel van deze structuur is dat het overzicht beter is en dat je makkelijker vanuit andere bestanden tijd-gerelateerde acties kan uitvoeren.
