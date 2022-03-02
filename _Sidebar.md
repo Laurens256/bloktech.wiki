@@ -1,7 +1,7 @@
 ## Concept
-* [Job Stories](https://github.com/Laurens256/bloktech/wiki/Het-concept#job-stories)
-* [Requirements](https://github.com/Laurens256/bloktech/wiki/Het-concept#requirements)
-* [Interface](https://github.com/Laurens256/bloktech/wiki/Het-concept#interface)
+* [Job Stories](https://github.com/Laurens256/bloktech/wiki/Concept#job-stories)
+* [Requirements](https://github.com/Laurens256/bloktech/wiki/Concept#requirements)
+* [Interface](https://github.com/Laurens256/bloktech/wiki/Concept#interface)
 
 ## Research
 * [Progressive enhancement](https://github.com/Laurens256/bloktech/wiki/Research#progressive-enhancement)
@@ -12,7 +12,7 @@
 * [Command line](https://github.com/Laurens256/bloktech/wiki/Config#command-line)
 
 ## Server side
-* [Socket.io]()
+* [Socket.io](https://github.com/Laurens256/bloktech/wiki/Server-side#socket.io)
 * [Templating engine](https://github.com/Laurens256/bloktech/wiki/Server-side#templating-engine)
 * [Database](https://github.com/Laurens256/bloktech/wiki/Server-side#database)
 
