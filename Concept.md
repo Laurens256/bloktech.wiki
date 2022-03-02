@@ -6,7 +6,7 @@ Op deze pagina zal ik de gedachtegang en keuzes die tot mijn uiteindelijk concep
 * Wanneer ik mensen zoek om mee te matchen wil ik zoveel mogelijk mensen met dezelfde interesses zien.
 * Als ik iemand niet meer leuk vind wil ik deze persoon kunnnen verwijderen
 
-## Requirement list
+## Requirements
 **Swipen:**
 * Swipe functie
 * Matching systeem
