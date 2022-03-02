@@ -12,7 +12,7 @@
 * [Command line](https://github.com/Laurens256/bloktech/wiki/Config#command-line)
 
 ## Server side
-* [Socket.io](https://github.com/Laurens256/bloktech/wiki/Server-side#socketio)
+* [Socket.io](https://github.com/Laurens256/bloktech/wiki/Server-side#socket-io)
 * [Templating engine](https://github.com/Laurens256/bloktech/wiki/Server-side#templating-engine)
 * [Database](https://github.com/Laurens256/bloktech/wiki/Server-side#database)
 
