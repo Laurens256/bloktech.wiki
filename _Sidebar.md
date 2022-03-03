@@ -5,6 +5,7 @@
 
 ## Research
 * [Progressive enhancement](https://github.com/Laurens256/bloktech/wiki/Research#progressive-enhancement)
+* [Markdown](https://github.com/Laurens256/bloktech/wiki/Research#markdown)
 
 ## Config
 * [Version control](https://github.com/Laurens256/bloktech/wiki/Config#version-control)
