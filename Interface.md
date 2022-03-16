@@ -1,2 +1,3 @@
 De interface van een chat-feature is niet al te ingewikkeld en bestaat slechts uit 1~3 schermen. Eerst wordt een "inlog" scherm getoond waar de gebruiker een naam kan invoeren en een room kan kiezen. Wanneer de gebruiker in een room zit toont de big screen versie rechts de chat en links in een lijst alle andere rooms. In de mobiele versie staat de chatlijst in een overlay die getoggled kan worden. Zie onderstaande wireframes voor meer informatie.
+<br>
 <img src="img/wireframes.png" alt="chat feature wireframes">
