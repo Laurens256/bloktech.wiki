@@ -1,4 +1,5 @@
-Deze wiki bevat de volledige documentatie van de chat feature gemaakt door Laurens Duin.
+## Over de wiki
+Deze wiki bevat de volledige documentatie van de chat feature gemaakt door Laurens Duin. Naast de documentatie van mijn werkproces vind je in deze wiki ook research over bijvoorbeeld [templating engines](https://github.com/Laurens256/bloktech/wiki/Templating-engine) of [progressive enhancement](https://github.com/Laurens256/bloktech/wiki/Progressive-enhancement). Alle andere stukken kan je vinden in de sidebar hiernaast.
 
 ## Concept & feature
 Het concept voor dit project is een matching-applicatie om gamers elkaar te laten vinden. Dit wordt bijvoorbeeld op basis gedaan van de games maar ook op de rank of taal. 
