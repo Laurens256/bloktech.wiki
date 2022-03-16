@@ -1,0 +1,2 @@
+De interface van een chat-feature is niet al te ingewikkeld en bestaat slechts uit 1~3 schermen. De big screen versie toont rechts de chat en links in een lijst alle openstaande chats. In de mobiele is het
+(Wireframes invoegen)

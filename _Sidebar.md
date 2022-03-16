@@ -1,21 +1,21 @@
 ## Concept
 * [Job Stories](https://github.com/Laurens256/bloktech/wiki/Concept#job-stories)
 * [Requirements](https://github.com/Laurens256/bloktech/wiki/Concept#requirements)
-* [Interface](https://github.com/Laurens256/bloktech/wiki/Concept#interface)
+* [Interface](https://github.com/Laurens256/bloktech/wiki/Interface)
 
 ## Research
-* [Progressive enhancement](https://github.com/Laurens256/bloktech/wiki/Research#progressive-enhancement)
-* [Markdown](https://github.com/Laurens256/bloktech/wiki/Research#markdown)
+* [Progressive enhancement](https://github.com/Laurens256/bloktech/wiki/Progressive-enhancement)
+* [Markdown](https://github.com/Laurens256/bloktech/wiki/Markdown)
 
 ## Config
-* [Version control](https://github.com/Laurens256/bloktech/wiki/Config#version-control)
+* [Version control](https://github.com/Laurens256/bloktech/wiki/Version-control)
 * [Text editor](https://github.com/Laurens256/bloktech/wiki/Config#text-editor)
 * [Command line](https://github.com/Laurens256/bloktech/wiki/Config#command-line)
 
 ## Server side
-* [Socket.io](https://github.com/Laurens256/bloktech/wiki/Server-side#socket-io)
-* [Templating engine](https://github.com/Laurens256/bloktech/wiki/Server-side#templating-engine)
-* [Database](https://github.com/Laurens256/bloktech/wiki/Server-side#database)
+* [Socket.io](https://github.com/Laurens256/bloktech/wiki/Socket-io)
+* [Templating engine](https://github.com/Laurens256/bloktech/wiki/Templating-engine)
+* [Database](https://github.com/Laurens256/bloktech/wiki/Database)
 
 ## Client side
 * [Javascript](https://github.com/Laurens256/bloktech/wiki/Client-side#javascript)

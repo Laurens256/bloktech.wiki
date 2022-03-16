@@ -23,5 +23,3 @@ Op deze pagina zal ik de gedachtegang en keuzes die tot mijn uiteindelijk concep
 **Verwijderen**
 * "Vrienden" systeem
 * Vrienden toevoegen en verwijderen
-
-## Interface
