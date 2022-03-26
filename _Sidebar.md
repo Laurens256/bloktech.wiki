@@ -1,3 +1,6 @@
+## Inhoudsopgave:
+* [Home](https://github.com/Laurens256/bloktech/wiki)
+
 ## Concept
 * [Job Stories](https://github.com/Laurens256/bloktech/wiki/Concept#job-stories)
 * [Requirements](https://github.com/Laurens256/bloktech/wiki/Concept#requirements)
