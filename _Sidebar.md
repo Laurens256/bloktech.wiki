@@ -14,6 +14,7 @@
 * [Version control](https://github.com/Laurens256/bloktech/wiki/Version-control)
 * [Text editor](https://github.com/Laurens256/bloktech/wiki/Config#text-editor)
 * [Command line](https://github.com/Laurens256/bloktech/wiki/Config#command-line)
+* [Linters & Formatters](https://github.com/Laurens256/bloktech/wiki/Linters-en-Formatters)
 
 ## Server side
 * [Socket.io](https://github.com/Laurens256/bloktech/wiki/Socket-io)

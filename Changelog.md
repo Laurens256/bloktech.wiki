@@ -36,3 +36,13 @@ Kleine bug fix, code in haakjes gezet die ervoor zorgde dat de verbinding met So
 
 ### 3.1.3
 [uniqid](https://www.npmjs.com/package/uniqid) node module toegevoegd aan het project. De module genereert een id die met het bericht wordt meegegeven. Dit zorgt ervoor dat in `messages.js` en id wordt gegeneerd die dus ook gebruikt kan worden om een bericht te verwijderen. Het voordeel van deze module is dat berichten dus niet eerst meer langs `mongodb.js` hoeven om een ObjectId te krijgen. Coole module👍
+
+### 3.2.0
+Database connection wordt aangemaakt in `mongoConnect.js`. Deze connection wordt 1 keer gemaakt waardoor er geen/nauwelijks delay is voor database acties. Er hoeft namelijk niet meer telkens gewacht te worden op `client.connect()` of `client.close()`.
+Ook zijn in deze versie onnodige classes en id's weggehaald. Deze classes en id's werden alleen gebruikt in css. Weggehaald voor overzicht en ter voorbereiding op styling.
+
+### 3.2.1
+Styles aangepast en een donker thema toegevoegd.
+
+### 3.2.2
+Sidebar height voor kleinere schermen (niet < 768px width schermen) gefixed. Kleine aanpassing aan chat bubbles
