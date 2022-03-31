@@ -26,4 +26,26 @@ JSLint is (arguably) de eerste Javascript linter. JSLint is in tegenstelling tot
 JSHint is een relatief nieuwere linter (net als ESLint) gereleased in februari 2011. Deze linter wordt net als de twee andere genoemde nog steeds actief onderhouden. Wat ik het beste aan deze linter vind is de documentatie/community. De documentatie over rules vond ik iets duidelijker dan die van ESLint. Wat ESLint daarentegen beter doet naar mijn mening, zijn de voorbeelden bij de rules. In de ESLint documentatie worden voorbeelden gegeven welke code met welke rules wel of niet een error zou geven. <br>
 
 **Conclusie** <br>
-In conclusie, de linter die je kiest hangt veel af van je persoonlijke voorkeur. Als je graag de community standard aanhoudt, kies dan JSLint. Dan hoef je je ook niet bezig te houden met instellingen en config. Als je wel graag zelf wat regels wil kunnen aanpassen, kies dan de linter die je het meest aanspreekt. You can't go wrong met ESLint of JSHint, daarnaast zijn er nog talloze andere linters als deze twee je toch niet het beste lijken.
+In conclusie, de linter die je kiest hangt veel af van je persoonlijke voorkeur. Als je graag de community standard aanhoudt, kies dan JSLint. Dan hoef je je ook niet bezig te houden met instellingen en config. Als je wel graag zelf wat regels wil kunnen aanpassen, kies dan de linter die je het meest aanspreekt. You can't go wrong met ESLint of JSHint, daarnaast zijn er nog talloze andere linters als deze twee je toch niet het beste lijken. <br><br>
+
+## Formatters
+Een formatter is een tool die je helpt code netjes neer te zetten. Een formatter wordt meestal gebruikt om indents te regelen en om regels duidelijk onder elkaar neer te zetten. Hieronder een voorbeeld.
+Zonder formatter:
+``` js
+if(condition) { console.log("if");} 
+else {
+console.log("else");
+}
+``` 
+<br>
+
+Met formatter:
+``` js
+if (condition) {
+    console.log("if");
+} else {
+    console.log("else");
+}
+```
+
+De regels die formatters aanhouden zijn vaak de industry standard. Omdat niet iedereen die standaard gebruikt, zijn er ook formatters die custom rules toestaan. Een voorbeeld van zo'n formatter is Beautify. Beautify is een formatter die te downloaden is als extensions in vscode. 
