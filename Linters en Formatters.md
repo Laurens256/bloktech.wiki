@@ -48,4 +48,6 @@ if (condition) {
 }
 ```
 
-De regels die formatters aanhouden zijn vaak de industry standard. Omdat niet iedereen die standaard gebruikt, zijn er ook formatters die custom rules toestaan. Een voorbeeld van zo'n formatter is Beautify. Beautify is een formatter die te downloaden is als extensions in vscode. 
+De regels die formatters aanhouden zijn vaak de industry standard. Omdat niet iedereen die standaard gebruikt, zijn er ook formatters die custom rules toestaan. Een voorbeeld van zo'n formatter is Beautify. Beautify is een formatter die te downloaden is als extensions in vscode. In eerste instantie was de custom rules mogelijkheid van beautify een groott aantrekpunt voor mij. Na het gebruiken van de extension met de default settings kwam ik er echter achter dat ik de default settings wel goed vond.
+
+Een formatter die ik eerder gebruikt had is prettier. Ook dit is een extension die te downloaden is in vscode. De reden dat ik deze formatter niet meer gebruik is omdat deze formatter botste met mijn linter. Omdat prettier niet instelbaar is zoals beautify, kon ik niks doen aan dit probleem. Hierdoor ben ik overgestapt op beautify.
