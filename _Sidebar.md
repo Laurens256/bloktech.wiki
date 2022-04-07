@@ -22,6 +22,7 @@
 * [Database](https://github.com/Laurens256/bloktech/wiki/Database)
 
 ## Client side
+* [API](https://github.com/Laurens256/bloktech/wiki/api)
 * [Javascript](https://github.com/Laurens256/bloktech/wiki/Client-side#javascript)
 
 ## Meta
