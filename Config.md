@@ -4,6 +4,7 @@ De text editor die ik gebruik is visual studio code(vscode). Ik gebruik vscode v
 ## Command line
 Ik gebruik de Windows subsystem for Linux(wsl) command line om bijvoorbeeld te pushen naar git. Wsl is een Windows feature waarmee je een Linux file-systeem kan gebruiken. Via de wsl cli open je bijvoorbeeld je code in vscode of push je naar je git repo.
 
+### Linux commands (ubuntu)
 Een aantal commands die belangrijk zijn om de linux command line te gebruiken:
 | Command | Uitleg | Voorbeeld |
 |---|---|---|
@@ -16,6 +17,21 @@ Een aantal commands die belangrijk zijn om de linux command line te gebruiken:
 | `sudo`  | superuser do, voert command uit met systeemrechten | `sudo apt-get update` |
 | `install`  | Installeer een package/programma | `sudo apt install curl` |
 | `clear`  | maak de terminal leeg | `clear` |
+
+### Git commands
+Nu we de basis weten van de Linux commands, is het handig om wat Git commands te leren. Git commands gebruik je bijvoorbeeld om code uit repositories te pushen of pullen.
+N.B.: Al deze commands hebben vooraafgaand het woord `git`. `clone` wordt dus `git clone`.
+| Command | Uitleg | Voorbeeld |
+|---|---|---|
+| `clone` | Clone een github repo naar je computer | `git clone https://github.com/ArisRosbach/blokTech.wiki.git` |
+| `pull` | Haal het werk op uit een repo en update je lokale werk | `git pull https://github.com/ArisRosbach/blokTech.wiki.git` |
+| `commit` |  | `git commit -m "bugfix"` |
+| `push` |  | `git push origin branchName` |
+| `checkout` |  | `git checkout -b branchName` |
+| `status` |  | `git status` |
+| `` |  | `` |
+| `` |  | `` |
+| `` |  | `` |
 
 ### Resources
 * https://code.visualstudio.com/docs/editor/whyvscode#:~:text=With%20support%20for%20hundreds%20of,navigate%20your%20code%20with%20ease.
