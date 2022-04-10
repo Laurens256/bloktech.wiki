@@ -28,17 +28,3 @@ In deze function wordt de value van de tekstbox meegegeven als parameter met het
 ```
 
 Functions worden dus niet alleen server side ge emit. De voorbeeldfunctie van het kopje hierboven bijvoorbeeld, wordt vanuit de client side aangeroepen wanneer de gebruiker een bericht verstuurt. Het fijne aan socket.io is dat socket events bi directioneel kunnen worden verzonden en ontvangen. Hierdoor kan je zowel vanuit de server side als de client side dezelfde functie aanroepen.
-
-
-## CSS
-Qua CSS houdt ik een strakke structuur aan. Bovenaan het CSS bestand begin ik met de gebruikelijke margin/padding reset. Daaronder staan alle kleur variabelen. Kleur variabelen worden aangemaakt wanneer een kleur vaker dan 1 keer wordt gebruikt of wanneer een kleur anders wordt in donker/licht thema.
-
-Verder gebruik ik zo min mogelijk classes in mijn CSS. Iedere pagina is gewrapped in een div met een class zodat pagina's apart kunnen worden aangesproken. Boven ieder "onderdeel" van de site wordt een comment op deze manier neergezet:
-``` css
-/*****************************
-chat (messages)
-*****************************/
-```
-Boven deze comments zijn altijd (minstens) 3 witregels te vinden. Verder worden comments van 1 regel toegevoegd waar nodig. Een voorbeeld hiervan is wanneer `calc` wordt gebruikt. Hierbij wordt in de comment gezet wat er wordt berekend en waar de nummers vandaan komen. 
-
-Al deze regels zorgen ervoor dat mijn css gestructureerd en beter te lezen is. Vooral voor dit project is dat belangrijk omdat ik later met anderen moet samenwerken.

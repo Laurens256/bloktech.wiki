@@ -25,13 +25,10 @@ N.B.: Al deze commands hebben vooraafgaand het woord `git`. `clone` wordt dus `g
 |---|---|---|
 | `clone` | Clone een github repo naar je computer | `git clone https://github.com/ArisRosbach/blokTech.wiki.git` |
 | `pull` | Haal het werk op uit een repo en update je lokale werk | `git pull https://github.com/ArisRosbach/blokTech.wiki.git` |
-| `commit` |  | `git commit -m "bugfix"` |
-| `push` |  | `git push origin branchName` |
-| `checkout` |  | `git checkout -b branchName` |
-| `status` |  | `git status` |
-| `` |  | `` |
-| `` |  | `` |
-| `` |  | `` |
+| `commit` | Sla bestanden op in lokale repo | `git commit -m "bugfix"` |
+| `push` | Sla bestanden op in online repo | `git push origin branchName` |
+| `checkout` | Verander van branch | `git checkout -b branchName` |
+| `status` | Toont huidige repo en file changes | `git status` |
 
 ### Resources
 * https://code.visualstudio.com/docs/editor/whyvscode#:~:text=With%20support%20for%20hundreds%20of,navigate%20your%20code%20with%20ease.

@@ -15,6 +15,7 @@
 * [Text editor](https://github.com/Laurens256/bloktech/wiki/Config#text-editor)
 * [Command line](https://github.com/Laurens256/bloktech/wiki/Config#command-line)
 * [Linters & Formatters](https://github.com/Laurens256/bloktech/wiki/Linters-en-Formatters)
+* [Coding standards](https://github.com/Laurens256/bloktech/wiki/Coding-standards)
 
 ## Server side
 * [Socket.io](https://github.com/Laurens256/bloktech/wiki/Socket-io)
