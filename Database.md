@@ -1,7 +1,7 @@
 ## Wat is een database
 
 ## Mijn database structuur
-Mijn database slaat alle chats op gesorteerd op de room. Iedere chatroom krijgt dus zijn eigen collection met daarin objects voor ieder bericht. De data in deze objects is bijvoorbeeld de naam van de afzender, het tijdstip en het bericht zelf. Die structuur wordt gehandhaafd via `utils/io/messages.js`. Zo ziet dat eruit in de code:
+Mijn database slaat alle chats, gesorteerd op de room op. Iedere chatroom krijgt dus zijn eigen collection met daarin objects voor ieder bericht. De data in deze objects is bijvoorbeeld de naam van de afzender, het tijdstip en het bericht zelf. Die structuur wordt gehandhaafd via `utils/io/messages.js`. Zo ziet dat eruit in de code:
 ``` js
 function formatMessage (user, msg) {
   const allDate = getAllDate();
@@ -23,4 +23,4 @@ function formatMessage (user, msg) {
 ```
 
 In de database ziet dat er zo uit:
-**plaatje**
+<img src="img/db.png" alt="database bericht structuur">

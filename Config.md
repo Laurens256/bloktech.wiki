@@ -32,7 +32,6 @@ N.B.: Al deze commands hebben vooraafgaand het woord `git`. `clone` wordt dus `g
 
 ### Resources
 * https://code.visualstudio.com/docs/editor/whyvscode#:~:text=With%20support%20for%20hundreds%20of,navigate%20your%20code%20with%20ease.
-<br>
 * https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux
 * https://docs.microsoft.com/en-us/windows/wsl/faq 
 * https://www.tutorialworks.com/linux-commands/ 

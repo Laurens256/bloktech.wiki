@@ -27,3 +27,17 @@ height: calc(100% - 7.75em - 1px);   /* som van header en form + padding + heade
 ```
 
 Al deze regels zorgen ervoor dat mijn css gestructureerd en beter te lezen is. Vooral voor dit project is dat belangrijk omdat ik later met anderen moet samenwerken.
+
+## Javascript
+In Javascript maak ik zowel gebruik van ES5 en de nieuwere versie; ES6. Hier gebruik ik (naar mijn mening) het beste van beiden. Om string en variabelen te combineren, bijvoorbeeld in de console, gebruik ik template literals. Template literals is een ES6 functie die het makkelijker maakt om strings en variabelen te combineren. De syntax van een template literal is als volgt:
+``` js
+`Welkom op mijn website, ${naam}. Make yourself at home`;
+```
+Deze syntax is naar mijn mening een stuk duidelijker en sneller te typen dan de ES5 syntax van:
+``` js
+"Welkom op mijn website, " + naam + ". Make yourself at home";
+```
+
+Om variabelen te declareren gebruik ik de ES6 manier; met `let` en `const`. Ik gebruik let en const omdat het hiermee duidelijker te lezen is waar variabelen voor worden gemaakt. Wanneer je bijvoorbeeld een variabele met let aanmaakt, is het meteen duidelijk dat deze variabele van waarde kan/gaat veranderen. Wanneer const wordt gebruikt weet je dat de waarde vast staat.
+
+Voor functions gebruik ik veelal de ES5 manier om function te schrijven (met het `function` keyword). Dit doe ik omdat ik deze manier van functies maken duidelijker is om te lezen dan de ES6 manier (arrow functions). Gelukkig is ES6 backwards compatible en kan je deze versies dus door elkaar gebruiken zoals je wil.

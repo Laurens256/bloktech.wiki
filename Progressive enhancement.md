@@ -9,9 +9,7 @@ Een van de makkelijkste manieren om progressive enhancement toe te passen is doo
 ### Socket io
 In mijn chat-feature pas ik progressive enhancement toe door gebruikers met slechter wifi toch nog gemakkelijk te kunnen laten chatten. Dit doe ik door gebruikers berichten te laten sturen (en lezen), zelfs wanneer ze even geen wifi hebben. De berichten worden dan automatisch verzonden wanneer de gebruiker wel wifi heeft. De gebruiker zal wel een verbinding nodig hebben om het bericht uiteindelijk aan te laten komen maar kan dus wel alvast het bericht verzenden.
 
-Deze progresive enhancement heb ik toegepast door de volgorde van mijn code wat aan te passen. Voorheen werden berichten voordat ze verzonden werden, in de database opgeslagen. Dit is een actie waar altijd wifi voor nodig is. Als de gebruiker dus geen wifi had tijdens het verzenden, werd het bericht helemaal niet verzonden. De volgorde die ik nu aanhoudt zorgt ervoor dat berichten eerst worden verzonden en dan pas worden opgeslagen in de database. 
-**Plaatje**
-**meer uitwerken**
+Deze progresive enhancement heb ik toegepast door de volgorde van mijn code wat aan te passen. Voorheen werden berichten voordat ze verzonden werden, in de database opgeslagen. Dit is een actie waar altijd wifi voor nodig is. Als de gebruiker dus geen wifi had tijdens het verzenden, werd het bericht helemaal niet verzonden. De volgorde die ik nu aanhoudt zorgt ervoor dat berichten eerst worden verzonden en dan pas worden opgeslagen in de database. Deze volgorde zorgt ervoor dat de ["offline behavior"](https://socket.io/docs/v3/client-offline-behavior/) van Socket IO kan worden toegepast.
 
 ### Niet uitgewerkt
 Een manier om de Socket io progressive enhancement nog verder toe te passen zou met localStorage zijn. Hiermee zouden verzonden berichten zonder wifi kunnen worden opgeslagen in de browser. Deze berichten zouden dan automatisch verzonden kunnen worden zodra de gebruiker weer verbonden is. Het voordeel van deze uitwerking ten opzichte van mijn huidige uitwerking is dat local storage opgeslagen blijft wanneer de gebruiker de browser verlaat (bij de meeste browsers). De reden dat ik deze uitwerking niet toepas is dat de toegevoegde waarde naar mijn mening niet enorm zou zijn en omdat ik geen tijd heb. <br>
@@ -19,4 +17,5 @@ Een manier om de Socket io progressive enhancement nog verder toe te passen zou 
 
 ## Resources 
 * https://webdesignerwall.com/tutorials/css3-font-face-design-guide 
+* https://socket.io/docs/v3/client-offline-behavior/ 
 * https://dev.to/ansub/what-is-local-storage-1im9

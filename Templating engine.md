@@ -38,8 +38,6 @@ Als laatste heb ik Pug (voorheen Jade) onderzocht. De reden dat ik deze tot het 
 De templating engine die ik uiteindelijk gekozen heb is Handlebars. De reden dat ik Handlebars boven EJS heb verkozen is de syntax. 
 
 ### Resources
-
-<br>
 * https://www.slant.co/versus/181/185/~handlebars-js_vs_pug-jade
 * https://handlebarsjs.com/guide/#what-is-handlebars 
 * https://ejs.co/#install
