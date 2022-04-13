@@ -16,7 +16,6 @@
 * [Command line](https://github.com/Laurens256/bloktech/wiki/Config#command-line)
 * [Linters & Formatters](https://github.com/Laurens256/bloktech/wiki/Linters-en-Formatters)
 * [Coding standards](https://github.com/Laurens256/bloktech/wiki/Coding-standards)
-* [Deployment](https://github.com/Laurens256/bloktech/wiki/Deployment)
 
 ## Server side
 * [Templating engine](https://github.com/Laurens256/bloktech/wiki/Templating-engine)
